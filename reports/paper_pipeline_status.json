@@ -1,8 +1,8 @@
 {
   "pipeline": "PAPER_CYCLE",
   "status": "success",
-  "at_utc": "2026-12-02T04:57:47+00:00",
-  "run_id": "46813498452",
-  "trigger_sha": "bb6ff1cb60100d86fc7497665465d5381987911e",
+  "at_utc": "2026-12-03T09:24:19+00:00",
+  "run_id": "47075561540",
+  "trigger_sha": "fd14de0a022bbfa58f8101776102a13582a49bc6",
   "event": "schedule"
 }

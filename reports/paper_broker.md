@@ -11,7 +11,7 @@
 ## Accounts
 
 - KR KRW: equity=9,854,899.12, cash=9,854,899.12, return=-1.45%, max_dd=-2.39%, halt=False, positions=0, trades=4, dividends=0.00
-- US USD: equity=9,818.91, cash=7,640.13, return=-1.81%, max_dd=-4.60%, halt=False, positions=1, trades=8, dividends=0.00
+- US USD: equity=9,830.65, cash=7,640.13, return=-1.69%, max_dd=-4.60%, halt=False, positions=1, trades=8, dividends=0.00
 
 ## This run
 

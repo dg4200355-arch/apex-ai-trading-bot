@@ -11,8 +11,9 @@
 ## Accounts
 
 - KR KRW: equity=9,854,899.12, cash=9,854,899.12, return=-1.45%, max_dd=-2.39%, halt=False, positions=0, trades=4, dividends=0.00
-- US USD: equity=9,833.79, cash=7,640.13, return=-1.66%, max_dd=-4.60%, halt=False, positions=1, trades=8, dividends=0.00
+- US USD: equity=9,806.95, cash=7,640.13, return=-1.93%, max_dd=-4.60%, halt=False, positions=1, trades=8, dividends=0.00
 
 ## This run
 
-- order/action events: 0
+- order/action events: 1
+- 2026-12-08 US XOM BUY BLOCKED NOT_FROZEN_VERIFIED

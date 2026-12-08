@@ -11,7 +11,7 @@ This stage never places orders.
 
 ## Status
 
-- Chevron (CVX): cluster=C1, leader=-, max_corr=0.867 vs ExxonMobil, risk=⚠️, allowed=❌, waiting=동결재검증, 전진검증
+- Chevron (CVX): cluster=C1, leader=-, max_corr=0.867 vs ExxonMobil, risk=⚠️, allowed=❌, waiting=전진검증
 - Visa (V): cluster=C2, leader=-, max_corr=0.883 vs Mastercard, risk=⚠️, allowed=❌, waiting=전진검증
 - Mastercard (MA): cluster=C2, leader=-, max_corr=0.883 vs Visa, risk=⚠️, allowed=❌, waiting=전진검증
 - AbbVie (ABBV): cluster=C3, leader=-, max_corr=0.560 vs Johnson&Johnson, risk=-, allowed=❌, waiting=동결재검증, 전진검증
@@ -26,4 +26,4 @@ This stage never places orders.
 - Walmart (WMT): cluster=C12, leader=-, max_corr=0.667 vs Costco, risk=-, allowed=❌, waiting=동결재검증, 전진검증
 - ExxonMobil (XOM): cluster=C1, leader=-, max_corr=0.867 vs Chevron, risk=⚠️, allowed=❌, waiting=동결재검증, 전진검증
 - Costco (COST): cluster=C13, leader=-, max_corr=0.667 vs Walmart, risk=-, allowed=❌, waiting=전진검증
-- 대한항공 (003490.KS): cluster=C14, leader=-, max_corr=0.385 vs 셀트리온, risk=-, allowed=❌, waiting=전진검증
+- 대한항공 (003490.KS): cluster=C14, leader=-, max_corr=0.383 vs 신한지주, risk=-, allowed=❌, waiting=전진검증

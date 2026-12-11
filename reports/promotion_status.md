@@ -2,7 +2,7 @@
 
 - gate: promotion-gate-1.3-frozen-admission
 - tracked candidates: 16
-- frozen-confirm verified: 6
+- frozen-confirm verified: 4
 - forward-validated: 0
 - forward-failed: 1
 
@@ -25,7 +25,7 @@ No status places orders or guarantees future returns.
 - 관찰중 Coca-Cola (KO): frozen=LEGACY_LOCKED, obs=49, trades=0, forward=0.00%, bootstrap=-, forward_q=-, waiting=동결재검증, 관측<60, 거래<5, 전진수익
 - 관찰중 Johnson&Johnson (JNJ): frozen=LEGACY_LOCKED, obs=39, trades=1, forward=-6.75%, bootstrap=-, forward_q=-, waiting=동결재검증, 관측<60, 거래<5, 전진수익
 - 관찰중 Eli Lilly (LLY): frozen=LEGACY_LOCKED, obs=39, trades=0, forward=0.00%, bootstrap=-, forward_q=-, waiting=동결재검증, 관측<60, 거래<5, 전진수익
-- 관찰중 Walmart (WMT): frozen=FROZEN_VERIFIED, obs=24, trades=0, forward=0.00%, bootstrap=-, forward_q=-, waiting=관측<60, 거래<5, 전진수익
+- 관찰중 Walmart (WMT): frozen=LEGACY_LOCKED, obs=24, trades=0, forward=0.00%, bootstrap=-, forward_q=-, waiting=동결재검증, 관측<60, 거래<5, 전진수익
 - 관찰중 ExxonMobil (XOM): frozen=LEGACY_LOCKED, obs=18, trades=2, forward=-4.03%, bootstrap=-, forward_q=-, waiting=동결재검증, 관측<60, 거래<5, 전진수익
-- 관찰중 Costco (COST): frozen=FROZEN_VERIFIED, obs=15, trades=0, forward=-3.54%, bootstrap=-, forward_q=-, waiting=관측<60, 거래<5, 전진수익
+- 관찰중 Costco (COST): frozen=LEGACY_LOCKED, obs=15, trades=0, forward=0.00%, bootstrap=-, forward_q=-, waiting=동결재검증, 관측<60, 거래<5, 전진수익
 - 관찰중 대한항공 (003490.KS): frozen=FROZEN_VERIFIED, obs=13, trades=0, forward=0.00%, bootstrap=-, forward_q=-, waiting=관측<60, 거래<5, 전진수익

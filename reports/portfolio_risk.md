@@ -19,7 +19,7 @@ This stage never places orders.
 - Caterpillar (CAT): cluster=C5, leader=-, max_corr=0.024 vs Eli Lilly, risk=-, allowed=❌, waiting=동결재검증, 전진검증
 - Berkshire (BRK-B): cluster=C6, leader=-, max_corr=0.436 vs Mastercard, risk=-, allowed=❌, waiting=동결재검증, 전진검증
 - 셀트리온 (068270.KS): cluster=C7, leader=-, max_corr=0.433 vs 신한지주, risk=-, allowed=❌, waiting=동결재검증, 전진검증
-- NAVER (035420.KS): cluster=C8, leader=-, max_corr=0.349 vs 셀트리온, risk=-, allowed=❌, waiting=동결재검증, 전진검증
+- NAVER (035420.KS): cluster=C8, leader=-, max_corr=0.348 vs 셀트리온, risk=-, allowed=❌, waiting=동결재검증, 전진검증
 - Coca-Cola (KO): cluster=C9, leader=-, max_corr=0.475 vs Costco, risk=-, allowed=❌, waiting=동결재검증, 전진검증
 - Johnson&Johnson (JNJ): cluster=C10, leader=-, max_corr=0.546 vs AbbVie, risk=-, allowed=❌, waiting=동결재검증, 전진검증
 - Eli Lilly (LLY): cluster=C11, leader=-, max_corr=0.490 vs Johnson&Johnson, risk=-, allowed=❌, waiting=동결재검증, 전진검증

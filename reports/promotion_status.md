@@ -19,7 +19,7 @@ No status places orders or guarantees future returns.
 - 관찰중 AbbVie (ABBV): frozen=LEGACY_LOCKED, obs=74, trades=1, forward=4.66%, bootstrap=-, forward_q=-, waiting=동결재검증, 거래<5
 - 관찰중 신한지주 (055550.KS): frozen=FROZEN_VERIFIED, obs=68, trades=1, forward=0.06%, bootstrap=-, forward_q=-, waiting=거래<5
 - 관찰중 Caterpillar (CAT): frozen=LEGACY_LOCKED, obs=66, trades=1, forward=-5.49%, bootstrap=-, forward_q=-, waiting=동결재검증, 거래<5, 전진수익
-- 관찰중 Berkshire (BRK-B): frozen=LEGACY_LOCKED, obs=65, trades=0, forward=0.00%, bootstrap=-, forward_q=-, waiting=동결재검증, 거래<5, 전진수익
+- 관찰중 Berkshire (BRK-B): frozen=LEGACY_LOCKED, obs=65, trades=0, forward=2.72%, bootstrap=-, forward_q=-, waiting=동결재검증, 거래<5
 - 관찰중 셀트리온 (068270.KS): frozen=LEGACY_LOCKED, obs=62, trades=1, forward=2.88%, bootstrap=-, forward_q=-, waiting=동결재검증, 거래<5
 - 전진실패 NAVER (035420.KS): frozen=LEGACY_LOCKED, obs=57, trades=1, forward=-10.66%, bootstrap=-, forward_q=-, waiting=손실/MDD 중단기준
 - 관찰중 Coca-Cola (KO): frozen=LEGACY_LOCKED, obs=54, trades=0, forward=0.00%, bootstrap=-, forward_q=-, waiting=동결재검증, 관측<60, 거래<5, 전진수익

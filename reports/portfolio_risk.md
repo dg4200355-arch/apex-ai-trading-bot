@@ -16,14 +16,14 @@ This stage never places orders.
 - Mastercard (MA): cluster=C2, leader=-, max_corr=0.882 vs Visa, risk=⚠️, allowed=❌, waiting=동결재검증, 전진검증
 - AbbVie (ABBV): cluster=C3, leader=-, max_corr=0.551 vs Johnson&Johnson, risk=-, allowed=❌, waiting=동결재검증, 전진검증
 - 신한지주 (055550.KS): cluster=C4, leader=-, max_corr=0.433 vs 셀트리온, risk=-, allowed=❌, waiting=전진검증
-- Caterpillar (CAT): cluster=C5, leader=-, max_corr=0.022 vs Eli Lilly, risk=-, allowed=❌, waiting=동결재검증, 전진검증
+- Caterpillar (CAT): cluster=C5, leader=-, max_corr=0.021 vs Eli Lilly, risk=-, allowed=❌, waiting=동결재검증, 전진검증
 - Berkshire (BRK-B): cluster=C6, leader=-, max_corr=0.447 vs Mastercard, risk=-, allowed=❌, waiting=동결재검증, 전진검증
 - 셀트리온 (068270.KS): cluster=C7, leader=-, max_corr=0.433 vs 신한지주, risk=-, allowed=❌, waiting=동결재검증, 전진검증
-- NAVER (035420.KS): cluster=C8, leader=-, max_corr=0.347 vs 셀트리온, risk=-, allowed=❌, waiting=동결재검증, 전진검증
-- Coca-Cola (KO): cluster=C9, leader=-, max_corr=0.475 vs Costco, risk=-, allowed=❌, waiting=동결재검증, 전진검증
+- NAVER (035420.KS): cluster=C8, leader=-, max_corr=0.348 vs 셀트리온, risk=-, allowed=❌, waiting=동결재검증, 전진검증
+- Coca-Cola (KO): cluster=C9, leader=-, max_corr=0.477 vs Costco, risk=-, allowed=❌, waiting=동결재검증, 전진검증
 - Johnson&Johnson (JNJ): cluster=C10, leader=-, max_corr=0.551 vs AbbVie, risk=-, allowed=❌, waiting=동결재검증, 전진검증
 - Eli Lilly (LLY): cluster=C11, leader=-, max_corr=0.492 vs Johnson&Johnson, risk=-, allowed=❌, waiting=동결재검증, 전진검증
-- Walmart (WMT): cluster=C12, leader=-, max_corr=0.674 vs Costco, risk=-, allowed=❌, waiting=전진검증
+- Walmart (WMT): cluster=C12, leader=-, max_corr=0.673 vs Costco, risk=-, allowed=❌, waiting=전진검증
 - ExxonMobil (XOM): cluster=C1, leader=-, max_corr=0.877 vs Chevron, risk=⚠️, allowed=❌, waiting=동결재검증, 전진검증
-- Costco (COST): cluster=C13, leader=-, max_corr=0.674 vs Walmart, risk=-, allowed=❌, waiting=동결재검증, 전진검증
+- Costco (COST): cluster=C13, leader=-, max_corr=0.673 vs Walmart, risk=-, allowed=❌, waiting=동결재검증, 전진검증
 - 대한항공 (003490.KS): cluster=C14, leader=-, max_corr=0.395 vs 셀트리온, risk=-, allowed=❌, waiting=동결재검증, 전진검증

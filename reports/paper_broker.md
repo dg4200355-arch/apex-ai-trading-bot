@@ -11,8 +11,13 @@
 ## Accounts
 
 - KR KRW: equity=9,854,899.12, cash=9,854,899.12, return=-1.45%, max_dd=-2.39%, halt=False, positions=0, trades=4, dividends=0.00
-- US USD: equity=9,789.78, cash=5,189.50, return=-2.10%, max_dd=-4.60%, halt=False, positions=2, trades=9, dividends=0.00
+- US USD: equity=9,898.51, cash=7,462.91, return=-1.01%, max_dd=-4.60%, halt=False, positions=1, trades=10, dividends=0.00
 
 ## This run
 
-- order/action events: 0
+- order/action events: 5
+- 2026-12-18 US BRK-B SELL FILLED VERIFICATION_REVOKED
+- 2026-12-18 US CVX BUY BLOCKED NOT_FROZEN_VERIFIED
+- 2026-12-18 US BRK-B BUY BLOCKED NOT_FROZEN_VERIFIED
+- 2026-12-18 US LLY BUY BLOCKED NOT_FROZEN_VERIFIED
+- 2026-12-18 US XOM BUY BLOCKED NOT_FROZEN_VERIFIED

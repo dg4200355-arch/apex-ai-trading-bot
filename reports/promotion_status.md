@@ -13,19 +13,19 @@ No status places orders or guarantees future returns.
 
 ## Status
 
-- 관찰중 Chevron (CVX): frozen=LEGACY_LOCKED, obs=96, trades=1, forward=8.16%, bootstrap=-, forward_q=-, waiting=동결재검증, 거래<5
+- 관찰중 Chevron (CVX): frozen=LEGACY_LOCKED, obs=96, trades=1, forward=6.15%, bootstrap=-, forward_q=-, waiting=동결재검증, 거래<5
 - 관찰중 Visa (V): frozen=FROZEN_VERIFIED, obs=96, trades=1, forward=2.34%, bootstrap=-, forward_q=-, waiting=거래<5
 - 관찰중 Mastercard (MA): frozen=LEGACY_LOCKED, obs=96, trades=1, forward=2.81%, bootstrap=-, forward_q=-, waiting=동결재검증, 거래<5
 - 관찰중 AbbVie (ABBV): frozen=LEGACY_LOCKED, obs=77, trades=1, forward=4.66%, bootstrap=-, forward_q=-, waiting=동결재검증, 거래<5
-- 관찰중 신한지주 (055550.KS): frozen=FROZEN_VERIFIED, obs=70, trades=1, forward=0.06%, bootstrap=-, forward_q=-, waiting=거래<5
+- 관찰중 신한지주 (055550.KS): frozen=FROZEN_VERIFIED, obs=71, trades=1, forward=0.06%, bootstrap=-, forward_q=-, waiting=거래<5
 - 관찰중 Caterpillar (CAT): frozen=LEGACY_LOCKED, obs=69, trades=1, forward=-5.49%, bootstrap=-, forward_q=-, waiting=동결재검증, 거래<5, 전진수익
 - 관찰중 Berkshire (BRK-B): frozen=LEGACY_LOCKED, obs=68, trades=1, forward=4.25%, bootstrap=-, forward_q=-, waiting=동결재검증, 거래<5
-- 관찰중 셀트리온 (068270.KS): frozen=LEGACY_LOCKED, obs=64, trades=1, forward=2.88%, bootstrap=-, forward_q=-, waiting=동결재검증, 거래<5
-- 전진실패 NAVER (035420.KS): frozen=LEGACY_LOCKED, obs=59, trades=1, forward=-10.66%, bootstrap=-, forward_q=-, waiting=손실/MDD 중단기준
+- 관찰중 셀트리온 (068270.KS): frozen=LEGACY_LOCKED, obs=65, trades=1, forward=2.88%, bootstrap=-, forward_q=-, waiting=동결재검증, 거래<5
+- 전진실패 NAVER (035420.KS): frozen=LEGACY_LOCKED, obs=60, trades=1, forward=-10.66%, bootstrap=-, forward_q=-, waiting=손실/MDD 중단기준
 - 관찰중 Coca-Cola (KO): frozen=LEGACY_LOCKED, obs=57, trades=0, forward=0.00%, bootstrap=-, forward_q=-, waiting=동결재검증, 관측<60, 거래<5, 전진수익
 - 관찰중 Johnson&Johnson (JNJ): frozen=LEGACY_LOCKED, obs=47, trades=1, forward=-6.75%, bootstrap=-, forward_q=-, waiting=동결재검증, 관측<60, 거래<5, 전진수익
-- 관찰중 Eli Lilly (LLY): frozen=LEGACY_LOCKED, obs=47, trades=0, forward=-0.25%, bootstrap=-, forward_q=-, waiting=동결재검증, 관측<60, 거래<5, 전진수익
-- 관찰중 Walmart (WMT): frozen=FROZEN_VERIFIED, obs=32, trades=0, forward=2.39%, bootstrap=-, forward_q=-, waiting=관측<60, 거래<5
-- 관찰중 ExxonMobil (XOM): frozen=LEGACY_LOCKED, obs=26, trades=2, forward=-0.49%, bootstrap=-, forward_q=-, waiting=동결재검증, 관측<60, 거래<5, 전진수익
+- 관찰중 Eli Lilly (LLY): frozen=LEGACY_LOCKED, obs=47, trades=0, forward=-0.87%, bootstrap=-, forward_q=-, waiting=동결재검증, 관측<60, 거래<5, 전진수익
+- 관찰중 Walmart (WMT): frozen=FROZEN_VERIFIED, obs=32, trades=0, forward=1.88%, bootstrap=-, forward_q=-, waiting=관측<60, 거래<5
+- 관찰중 ExxonMobil (XOM): frozen=LEGACY_LOCKED, obs=26, trades=2, forward=-2.49%, bootstrap=-, forward_q=-, waiting=동결재검증, 관측<60, 거래<5, 전진수익
 - 관찰중 Costco (COST): frozen=FROZEN_VERIFIED, obs=23, trades=1, forward=-3.02%, bootstrap=-, forward_q=-, waiting=관측<60, 거래<5, 전진수익
-- 관찰중 대한항공 (003490.KS): frozen=LEGACY_LOCKED, obs=20, trades=0, forward=0.00%, bootstrap=-, forward_q=-, waiting=동결재검증, 관측<60, 거래<5, 전진수익
+- 관찰중 대한항공 (003490.KS): frozen=LEGACY_LOCKED, obs=21, trades=0, forward=0.00%, bootstrap=-, forward_q=-, waiting=동결재검증, 관측<60, 거래<5, 전진수익

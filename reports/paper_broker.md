@@ -15,6 +15,4 @@
 
 ## This run
 
-- order/action events: 2
-- 2026-12-23 US CVX BUY BLOCKED NOT_FROZEN_VERIFIED
-- 2026-12-23 US LLY BUY BLOCKED NOT_FROZEN_VERIFIED
+- order/action events: 0

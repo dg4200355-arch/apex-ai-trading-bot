@@ -4,26 +4,23 @@
 - frozen candidates tracked: 16
 - frozen-confirm verified: 4
 - quarantined/locked: 12
-- rows written this run: 19
+- rows written this run: 16
 
 ## Latest
 
-- 대한항공 (003490.KS): verify=LEGACY_LOCKED, date=2026-12-24, signal=현금/청산, position=CASH, forward=0.00%, obs=22, update=NEW_BAR
-- Walmart (WMT): verify=FROZEN_VERIFIED, date=2026-12-23, signal=대기, position=LONG, forward=2.96%, obs=33, update=NO_NEW_BAR
-- Visa (V): verify=FROZEN_VERIFIED, date=2026-12-23, signal=대기, position=CASH, forward=2.34%, obs=97, update=NO_NEW_BAR
-- Costco (COST): verify=FROZEN_VERIFIED, date=2026-12-23, signal=대기, position=CASH, forward=-3.02%, obs=24, update=NO_NEW_BAR
-- Chevron (CVX): verify=LEGACY_LOCKED, date=2026-12-23, signal=대기, position=LONG, forward=8.23%, obs=97, update=NO_NEW_BAR
-- Mastercard (MA): verify=LEGACY_LOCKED, date=2026-12-23, signal=대기, position=CASH, forward=2.81%, obs=97, update=NO_NEW_BAR
-- AbbVie (ABBV): verify=LEGACY_LOCKED, date=2026-12-23, signal=대기, position=CASH, forward=4.66%, obs=78, update=NO_NEW_BAR
-- 신한지주 (055550.KS): verify=FROZEN_VERIFIED, date=2026-12-24, signal=현금/청산, position=CASH, forward=0.06%, obs=72, update=NEW_BAR
-- Caterpillar (CAT): verify=LEGACY_LOCKED, date=2026-12-23, signal=대기, position=CASH, forward=-5.49%, obs=70, update=NO_NEW_BAR
-- Berkshire (BRK-B): verify=LEGACY_LOCKED, date=2026-12-23, signal=대기, position=CASH, forward=4.25%, obs=69, update=NO_NEW_BAR
-- 셀트리온 (068270.KS): verify=LEGACY_LOCKED, date=2026-12-24, signal=현금/청산, position=CASH, forward=2.88%, obs=66, update=NEW_BAR
-- NAVER (035420.KS): verify=LEGACY_LOCKED, date=2026-12-24, signal=현금/청산, position=CASH, forward=-10.66%, obs=61, update=NEW_BAR
-- Coca-Cola (KO): verify=LEGACY_LOCKED, date=2026-12-23, signal=대기, position=CASH, forward=0.00%, obs=58, update=NO_NEW_BAR
-- Johnson&Johnson (JNJ): verify=LEGACY_LOCKED, date=2026-12-23, signal=대기, position=CASH, forward=-6.75%, obs=48, update=NO_NEW_BAR
-- Eli Lilly (LLY): verify=LEGACY_LOCKED, date=2026-12-23, signal=대기, position=LONG, forward=-0.32%, obs=48, update=NO_NEW_BAR
-- ExxonMobil (XOM): verify=LEGACY_LOCKED, date=2026-12-23, signal=대기, position=CASH, forward=-1.29%, obs=27, update=NO_NEW_BAR
-- Mastercard (MA): verify=LEGACY_LOCKED, date=2026-12-23, signal=인증상태변경, position=CASH, forward=2.81%, obs=97, update=VERIFICATION_UPDATE
-- 신한지주 (055550.KS): verify=LEGACY_LOCKED, date=2026-12-24, signal=인증상태변경, position=CASH, forward=0.06%, obs=72, update=VERIFICATION_UPDATE
-- 대한항공 (003490.KS): verify=FROZEN_VERIFIED, date=2026-12-24, signal=인증상태변경, position=CASH, forward=0.00%, obs=22, update=VERIFICATION_UPDATE
+- 대한항공 (003490.KS): verify=FROZEN_VERIFIED, date=2026-12-24, signal=대기, position=CASH, forward=0.00%, obs=22, update=NO_NEW_BAR
+- Walmart (WMT): verify=FROZEN_VERIFIED, date=2026-12-24, signal=보유/진입, position=LONG, forward=3.83%, obs=34, update=NEW_BAR
+- Visa (V): verify=FROZEN_VERIFIED, date=2026-12-24, signal=현금/청산, position=CASH, forward=2.34%, obs=98, update=NEW_BAR
+- Costco (COST): verify=FROZEN_VERIFIED, date=2026-12-24, signal=현금/청산, position=CASH, forward=-3.02%, obs=25, update=NEW_BAR
+- Chevron (CVX): verify=LEGACY_LOCKED, date=2026-12-24, signal=현금/청산, position=LONG, forward=8.96%, obs=98, update=NEW_BAR
+- Mastercard (MA): verify=LEGACY_LOCKED, date=2026-12-24, signal=현금/청산, position=CASH, forward=2.81%, obs=98, update=NEW_BAR
+- AbbVie (ABBV): verify=LEGACY_LOCKED, date=2026-12-24, signal=현금/청산, position=CASH, forward=4.66%, obs=79, update=NEW_BAR
+- 신한지주 (055550.KS): verify=LEGACY_LOCKED, date=2026-12-24, signal=대기, position=CASH, forward=0.06%, obs=72, update=NO_NEW_BAR
+- Caterpillar (CAT): verify=LEGACY_LOCKED, date=2026-12-24, signal=현금/청산, position=CASH, forward=-5.49%, obs=71, update=NEW_BAR
+- Berkshire (BRK-B): verify=LEGACY_LOCKED, date=2026-12-24, signal=현금/청산, position=CASH, forward=4.25%, obs=70, update=NEW_BAR
+- 셀트리온 (068270.KS): verify=LEGACY_LOCKED, date=2026-12-24, signal=대기, position=CASH, forward=2.88%, obs=66, update=NO_NEW_BAR
+- NAVER (035420.KS): verify=LEGACY_LOCKED, date=2026-12-24, signal=대기, position=CASH, forward=-10.66%, obs=61, update=NO_NEW_BAR
+- Coca-Cola (KO): verify=LEGACY_LOCKED, date=2026-12-24, signal=현금/청산, position=CASH, forward=0.00%, obs=59, update=NEW_BAR
+- Johnson&Johnson (JNJ): verify=LEGACY_LOCKED, date=2026-12-24, signal=현금/청산, position=CASH, forward=-6.75%, obs=49, update=NEW_BAR
+- Eli Lilly (LLY): verify=LEGACY_LOCKED, date=2026-12-24, signal=보유/진입, position=LONG, forward=1.10%, obs=49, update=NEW_BAR
+- ExxonMobil (XOM): verify=LEGACY_LOCKED, date=2026-12-24, signal=현금/청산, position=LONG, forward=-1.40%, obs=28, update=NEW_BAR

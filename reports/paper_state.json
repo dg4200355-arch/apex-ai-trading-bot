@@ -103,12 +103,12 @@
     "observations": 98,
     "last_signal_date": "2026-12-24",
     "tracker_version": "paper-forward-1.3-verification-timing",
-    "frozen_verified": false,
-    "quarantine_reason": "current stage-2 confirmation failed: 비용스트레스, 비용PF",
-    "verification_time_utc": "2026-11-06T01:45:28+00:00",
+    "frozen_verified": true,
+    "quarantine_reason": null,
+    "verification_time_utc": "2026-12-25T01:34:02+00:00",
     "admission_engine": "8.5-frozen-confirm",
-    "verification_effective_after_date": "2026-11-04",
-    "verification_revoked_after_date": "2026-12-17"
+    "verification_effective_after_date": "2026-12-23",
+    "verification_revoked_after_date": null
   },
   "ABBV": {
     "종목": "AbbVie",

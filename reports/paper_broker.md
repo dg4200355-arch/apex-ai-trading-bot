@@ -11,8 +11,10 @@
 ## Accounts
 
 - KR KRW: equity=9,854,899.12, cash=9,854,899.12, return=-1.45%, max_dd=-2.39%, halt=False, positions=0, trades=4, dividends=0.00
-- US USD: equity=9,944.61, cash=7,462.91, return=-0.55%, max_dd=-4.60%, halt=False, positions=1, trades=10, dividends=0.00
+- US USD: equity=9,918.44, cash=8,588.36, return=-0.82%, max_dd=-4.60%, halt=False, positions=1, trades=11, dividends=0.00
 
 ## This run
 
-- order/action events: 0
+- order/action events: 2
+- 2026-12-31 US WMT SELL FILLED SIGNAL_EXIT
+- 2026-12-31 US LLY BUY FILLED SIGNAL_ENTRY

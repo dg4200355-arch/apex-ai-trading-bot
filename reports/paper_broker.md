@@ -15,6 +15,4 @@
 
 ## This run
 
-- order/action events: 2
-- 2026-12-31 US WMT SELL FILLED SIGNAL_EXIT
-- 2026-12-31 US LLY BUY FILLED SIGNAL_ENTRY
+- order/action events: 0

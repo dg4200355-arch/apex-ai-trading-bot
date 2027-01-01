@@ -10,7 +10,7 @@
 ❌,전진실패,LEGACY_LOCKED,NAVER,035420.KS,반전,64,1,-0.106642893791688,-0.1446040387600357,0.0,0.0,-0.10964289379168801,,,,CASH,손실/MDD 중단기준,promotion-gate-1.3-frozen-admission
 ❌,관찰중,LEGACY_LOCKED,Coca-Cola,KO,반전,63,0,0.0,0.0,,,,,,,CASH,"동결재검증, 거래<5, 전진수익",promotion-gate-1.3-frozen-admission
 ❌,관찰중,LEGACY_LOCKED,Johnson&Johnson,JNJ,돌파,53,1,-0.0674659175485742,-0.07895412447210148,0.0,0.0,-0.07046591754857423,,,,CASH,"동결재검증, 관측<60, 거래<5, 전진수익",promotion-gate-1.3-frozen-admission
-❌,관찰중,FROZEN_VERIFIED,Eli Lilly,LLY,반전,53,0,0.0100484114977308,-0.018590004048080533,,,,,,,LONG,"관측<60, 거래<5",promotion-gate-1.3-frozen-admission
+❌,관찰중,FROZEN_VERIFIED,Eli Lilly,LLY,반전,53,0,0.0005778974801438,-0.018590004048080533,,,,,,,LONG,"관측<60, 거래<5",promotion-gate-1.3-frozen-admission
 ❌,관찰중,FROZEN_VERIFIED,Walmart,WMT,반전,38,1,0.0342921428897322,-0.008733946167652773,1.0,inf,0.031292142889732144,,,,CASH,"관측<60, 거래<5",promotion-gate-1.3-frozen-admission
 ❌,관찰중,LEGACY_LOCKED,ExxonMobil,XOM,반전,32,4,-0.0048413033119407,-0.08327620038052652,0.75,0.913751127116969,-0.01674785349346719,,,,CASH,"동결재검증, 관측<60, 거래<5, 전진수익",promotion-gate-1.3-frozen-admission
 ❌,관찰중,LEGACY_LOCKED,Costco,COST,돌파,29,1,-0.0302494902475788,-0.04100275459238012,0.0,0.0,-0.03324949024757884,,,,CASH,"동결재검증, 관측<60, 거래<5, 전진수익",promotion-gate-1.3-frozen-admission

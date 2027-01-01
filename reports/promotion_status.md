@@ -24,7 +24,7 @@ No status places orders or guarantees future returns.
 - 전진실패 NAVER (035420.KS): frozen=LEGACY_LOCKED, obs=64, trades=1, forward=-10.66%, bootstrap=-, forward_q=-, waiting=손실/MDD 중단기준
 - 관찰중 Coca-Cola (KO): frozen=LEGACY_LOCKED, obs=63, trades=0, forward=0.00%, bootstrap=-, forward_q=-, waiting=동결재검증, 거래<5, 전진수익
 - 관찰중 Johnson&Johnson (JNJ): frozen=LEGACY_LOCKED, obs=53, trades=1, forward=-6.75%, bootstrap=-, forward_q=-, waiting=동결재검증, 관측<60, 거래<5, 전진수익
-- 관찰중 Eli Lilly (LLY): frozen=FROZEN_VERIFIED, obs=53, trades=0, forward=1.00%, bootstrap=-, forward_q=-, waiting=관측<60, 거래<5
+- 관찰중 Eli Lilly (LLY): frozen=FROZEN_VERIFIED, obs=53, trades=0, forward=0.06%, bootstrap=-, forward_q=-, waiting=관측<60, 거래<5
 - 관찰중 Walmart (WMT): frozen=FROZEN_VERIFIED, obs=38, trades=1, forward=3.43%, bootstrap=-, forward_q=-, waiting=관측<60, 거래<5
 - 관찰중 ExxonMobil (XOM): frozen=LEGACY_LOCKED, obs=32, trades=4, forward=-0.48%, bootstrap=-, forward_q=-, waiting=동결재검증, 관측<60, 거래<5, 전진수익
 - 관찰중 Costco (COST): frozen=LEGACY_LOCKED, obs=29, trades=1, forward=-3.02%, bootstrap=-, forward_q=-, waiting=동결재검증, 관측<60, 거래<5, 전진수익

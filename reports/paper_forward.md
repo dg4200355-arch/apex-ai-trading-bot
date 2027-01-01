@@ -11,7 +11,7 @@
 - 대한항공 (003490.KS): verify=FROZEN_VERIFIED, date=2026-12-30, signal=대기, position=CASH, forward=0.00%, obs=25, update=NO_NEW_BAR
 - Walmart (WMT): verify=FROZEN_VERIFIED, date=2026-12-31, signal=대기, position=CASH, forward=3.43%, obs=38, update=NO_NEW_BAR
 - ExxonMobil (XOM): verify=LEGACY_LOCKED, date=2026-12-31, signal=대기, position=CASH, forward=-0.48%, obs=32, update=NO_NEW_BAR
-- Eli Lilly (LLY): verify=FROZEN_VERIFIED, date=2026-12-31, signal=대기, position=LONG, forward=1.00%, obs=53, update=NO_NEW_BAR
+- Eli Lilly (LLY): verify=FROZEN_VERIFIED, date=2026-12-31, signal=대기, position=LONG, forward=0.06%, obs=53, update=NO_NEW_BAR
 - Mastercard (MA): verify=FROZEN_VERIFIED, date=2026-12-31, signal=대기, position=CASH, forward=2.81%, obs=102, update=NO_NEW_BAR
 - Visa (V): verify=FROZEN_VERIFIED, date=2026-12-31, signal=대기, position=CASH, forward=2.34%, obs=102, update=NO_NEW_BAR
 - Chevron (CVX): verify=LEGACY_LOCKED, date=2026-12-31, signal=대기, position=CASH, forward=9.70%, obs=102, update=NO_NEW_BAR
